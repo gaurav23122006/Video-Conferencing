@@ -19,9 +19,19 @@ var connections = {};
 
 const peerConfigConnections = {
     "iceServers": [
-        { "urls": "stun:stun.l.google.com:19302" }
+        { urls: "stun:stun.l.google.com:19302" },
+        {
+            urls: "turn:a.relay.metered.ca:80",
+            username: "YAHAN_APNA_USERNAME_DAALO",
+            credential: "YAHAN_APNA_CREDENTIAL_DAALO"
+        },
+        {
+            urls: "turn:a.relay.metered.ca:443?transport=tcp",
+            username: "YAHAN_APNA_USERNAME_DAALO",
+            credential: "YAHAN_APNA_CREDENTIAL_DAALO"
+        }
     ]
-}
+};
 
 export default function VideoMeetComponent() {
 
